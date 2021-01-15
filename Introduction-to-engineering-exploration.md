@@ -1,4 +1,3 @@
 # Engineering Exploration
 ## Project Management
-### Need Statement
-Pet Feeding Bot
+### Need Statement : Pet Feeding Bot
