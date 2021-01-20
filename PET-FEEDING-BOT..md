@@ -7,3 +7,13 @@ While many are interested in raising pets, people are also becoming busy with th
 |SL no|Questions|Answers|Objective/Function/Constraint|
 |-----|---------|-------|-----------------------------|
 |1.|Should the machine be automatic or manual?|The Machine should be automatic|Objective|
+|2.|Machine should be fixed or portable?|The Machine should be portable|Objective|
+|3.|What should be the maximum weight of Machine?|Less than 2kgs|Constraint|
+|4.|What should be the Size of Machine?|Dimensions : 1.5 ft X 1.5 ft X 1.5 ft|Constraint|
+|5.|Should the machine be user friendly?|Yes|Objective|
+|6.|What other features are expected?|It should have a indicator to signal process completion,It must be clean and hygienic,Should sense the presence of pet|Function|
+|7.|How much machine can cost?|Try to make it within Rs 3000|Constraint|
+|8.|Number of times the pet should be fed each day|4 times a day|Constraint|
+|9.|Quantity of food that should be fed per feeding|200 grams|
+
+### 1.2 Basic Survey and requirements
