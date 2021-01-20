@@ -17,3 +17,5 @@ While many are interested in raising pets, people are also becoming busy with th
 |9.|Quantity of food that should be fed per feeding|200 grams|
 
 ### 1.2 Basic Survey and requirements
+|Sl no|Observation from Surveys|Requirements|
+|-----|------------------------|------------|
