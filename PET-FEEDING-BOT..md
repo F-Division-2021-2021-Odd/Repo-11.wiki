@@ -19,3 +19,10 @@ While many are interested in raising pets, people are also becoming busy with th
 ### 1.2 Basic Survey and requirements
 |Sl no|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
+|1.|Weight of Machine|It should be easy to carry and transportable|
+|2.|No of operations|The machine should work fine for at least 8 to 10 attempts|
+|3.|Cost|Machine should be built with minimum budget|
+|4.|Materials to be used|Materials used to build, must be non toxic and light weight|
+|5.|Number of times the pet should be fed each day |4|
+
+### 1.3 Identifying Client's Objectives
