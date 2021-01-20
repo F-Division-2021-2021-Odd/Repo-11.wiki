@@ -50,7 +50,7 @@ Design a automatic pet feeding machine, which is able to feed the pet at accurat
 
 ### Problem definition version 1.2 :- 
 
-Design a automatic pet feeding machine, which is able to do feed the pet at accurate timing and it should be a hygienic process, it should be portable and user friendly.Machine must not exceed the volume of 5 cubic feets , should be able to feed 4 times a day, budget to build should not exceed Rs. 3000 and it should work for 3 hours continuously.
+Design a automatic pet feeding machine, which is able to do feed the pet at accurate timing and it should be a hygienic process, it should be portable and user friendly.Machine must not exceed the volume of 5 cubic feets , should be able to feed 200grams of food 4 times a day, budget to build should not exceed Rs. 3000 and it should work for 3 hours continuously.
 
 ### 1.5 Establish Functions
 |Sl.No|Functions|
@@ -61,4 +61,4 @@ Design a automatic pet feeding machine, which is able to do feed the pet at accu
 |04|Should stop despensing the food if its already present in bowl|
 
 ### Problem definition version 1.3 :-
-Design a automatic pet feeding machine, which is able to feed the pet at accurate time and it should be a hygienic process, it should be portable and user-friendly. Machine must not exceed the volume of 5 cubic feet, should be able to feed the pet 4 times per day, budget to build should not exceed Rs. 3000 and it should work for 3 hours continuously. Machine should indicate the user after the pet is fed and should not dispense the food if its already present in the bowl.
+Design a automatic pet feeding machine which is controlled by a app, which is able to feed the pet at accurate time and it should be a hygienic process, it should be portable and user-friendly. Machine must not exceed the volume of 5 cubic feet, should be able to feed the pet 4 times per day, budget to build should not exceed Rs. 3000 and it should work for 3 hours continuously. Machine should indicate the user after the pet is fed and should not dispense the food if its already present in the bowl.
