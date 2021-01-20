@@ -14,7 +14,7 @@ While many are interested in raising pets, people are also becoming busy with th
 |6.|What other features are expected?|It should have a indicator to signal process completion,It must be clean and hygienic,Should sense the presence of pet|Function|
 |7.|How much machine can cost?|Try to make it within Rs 3000|Constraint|
 |8.|Number of times the pet should be fed each day|4 times a day|Constraint|
-|9.|Quantity of food that should be fed per feeding|200 grams|
+|9.|Quantity of food that should be fed per feeding|200 grams|Constraint|
 
 ### 1.2 Basic Survey and requirements
 |Sl no|Observation from Surveys|Requirements|
@@ -26,3 +26,5 @@ While many are interested in raising pets, people are also becoming busy with th
 |5.|Number of times the pet should be fed each day |4|
 
 ### 1.3 Identifying Client's Objectives
+|Sl.no|Objectives|
+|-----|----------|
