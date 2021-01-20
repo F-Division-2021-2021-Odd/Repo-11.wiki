@@ -5,3 +5,5 @@ While many are interested in raising pets, people are also becoming busy with th
 
 ### 1.1 Question and answer
 |SL no|Questions|Answers|Objective/Function/Constraint|
+|-----|---------|-------|-----------------------------|
+|1.|Should the machine be automatic or manual?|The Machine should be automatic|Objective|
