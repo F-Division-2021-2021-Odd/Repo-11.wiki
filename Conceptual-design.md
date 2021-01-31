@@ -5,7 +5,7 @@
 |-----|---------|
 |1|Alert the pet|
 |2|Sense the pet|
-|3|Release the pet|
+|3|Release the food|
 |4|Indication of process completion|
 
 # 2.2Function Tree
